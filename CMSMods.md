@@ -1,4 +1,4 @@
-##For Sixpack, run CMSACC with maint to have the B disk address the changes.
+## For Sixpack, run CMSACC with maint to have the B disk address the changes.
 
 
 |Name|Part|Function|Details|
@@ -13,7 +13,7 @@
 |DMSINS	|CMS	|CMS Initialization	|Modified to run SYSPROF EXEC before PROFILE EXEC
 |DMSQRY	|CMS	|CMS Query Command	|Pointed to by DMKCFC from command line processor
 
-##How to rebuild a CMS module
+## How to rebuild a CMS module
 
 The sixpack "SYSPROG MEMO" describes some of the mods. So if you want to assemble a CMS module do
 
@@ -23,7 +23,7 @@ VMFASM modulename DMSHRC (DISK
 Will assemble the module and leave the listing as "$modulename LISTING" on the A disk. 
 It will also leave a text deck. If you don't want that add "NODECK" to the options.
 
-##To see the mods to this system
+## To see the mods to this system
 see what CMS mods there are in the n-Pack logon to maint and type
 
 CMSACC
