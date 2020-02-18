@@ -2,7 +2,7 @@ For Sixpack, run CMSACC with maint to have the B disk address the changes.
 
 
 |Name|Part|Function|Details|
-|--------------------------|
+|----|----|--------|-------|
 |DMKSYS	|CP	|specify operator, maint userids and monitoring||
 |DMKCFC	|CP	|Define CP commands|maps command strings to module names|
 
