@@ -1,0 +1,21 @@
+# BREXX CMS Change LOG
+
+### CMS-0.9.1 - 24 Mar 2020
+    F0008 - Arguments Fixes
+            Display arguments for debugging purposes
+
+### CMS-0.9.0 - 1 Mar 2020
+    F0007 - Changed version scheme / point to avoid confusion with BREXX proper
+    F0004 - Make Re-entrant
+    F0006 - Fix error reading the REXX file actually being interpreted
+            Fix when program file not found the extra "STAT" Error message
+    F0003 - Fix Issue 1 (SAY - Trailing junk)
+    F0002 - Added mkonvm.bat (Make On VM/370) to help development workflow
+            (Allows the a VM to be prepped with source and a build)
+            Fixed MKBREXX EXEC to use the A Drive to detect UpToDate.
+
+### 2.1.9 - 22 Feb 2020
+    F0001 - Automated Build and Install
+
+### <=2.1.8
+    Prehistory Versions
