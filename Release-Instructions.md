@@ -11,8 +11,8 @@ TBC -  Currently we do not use pull requests (but we should)
 
 # Dev Workflow
 ## 0. Prelude
-`git fetch
-git status`
+    git fetch
+    git status
 
 ## 1. Create a feature branch
 `git checkout develop`
