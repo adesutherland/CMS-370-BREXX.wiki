@@ -1,9 +1,23 @@
 # BREXX CMS Change LOG
-
-### CMS-0.9.1 - 24 Mar 2020
-    F0008 - Arguments Fixes
-            Display arguments for debugging purposes
-
+### CMS-0.9.3 - 6 May 2020
+```
+F0011 - REXX Test Suite - hot Fix
+        Add source (including tests to BREXX 191)
+        Remove NOVALUE from REXXTRY EXEC
+F0005 - REXX Test Suite
+        Build: VMARC Files
+        Build: Add test suite to source tape and VMARC
+F0009 - External Calls to REXX Refactoring
+```
+### CMS-0.9.2 - 24 Mar 2020
+```
+F0008 - Arguments Fixes
+        Display arguments for debugging purposes
+```
+### CMS-0.9.1 - 1 Mar 2020
+```
+        Updated to latest VM/370 Docker image
+```
 ### CMS-0.9.0 - 1 Mar 2020
     F0007 - Changed version scheme / point to avoid confusion with BREXX proper
     F0004 - Make Re-entrant
