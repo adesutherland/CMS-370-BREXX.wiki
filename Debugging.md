@@ -1,6 +1,6 @@
 To build with the debugger change stdbrx.parm from
 
-    -O3 -S -D__CMS__ -DHAVE_CONFIG_H -o dd:out -
+    -O2 -S -D__CMS__ -DHAVE_CONFIG_H -o dd:out -
 
 to
 
