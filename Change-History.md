@@ -1,5 +1,25 @@
 # BREXX CMS Change LOG
 
+
+### CMS-0.9.6 - 26 July 2020
+```
+F0016 - Mod HRC402DS support
+        1/ Registering Entry Point (temporary)
+        2/ Arguments changes
+        3/ HI/HT changes
+      - YATA Reads directly from READER (build script)
+      - Builds on vm/370 container with builder tag (i.e. not latest)
+```
+### CMS-0.9.5 - 21 July 2020
+```
+F0015 - IO Updates to leverage GCCLIB >= 0.7.13 / f0029
+        (Stability and performance)
+        Initial Test Scripts
+      - Changed LREADINCSIZE from 32 to 250 to improve whole
+        file reading performance
+F0014 - Fix Memory leak on error in X2C
+F0013 - Possibility to turn on debug and turn off optimser
+```
 ### CMS-0.9.4 - 10 May 2020
 ```
 F0012 - HI/TS/TE Immediate Command Support
