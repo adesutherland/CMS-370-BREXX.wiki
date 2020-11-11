@@ -9,3 +9,9 @@ to
 The run with 
 
     BREXX -d rexxfile
+
+Alternatively 
+
+    TRACE DEBUG
+
+Turns on debugging from the next instructions
