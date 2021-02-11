@@ -24,71 +24,45 @@ These instructions assume the use of the CMS tape. However these instructions de
 
 The binary tape contains files that need to placed in different disks as follows.
 
-### C Header Files and MACLIB to GCCCMS 202 Disk
-* Attach tape via the Hercules console
-
-`devinit 480 gcclibbin.aws`
-
-* Logon to GCCCMS
-* Attach tape
-
-`attach 480 to gcccms as 181`
-
-* Access disk
-
-`access 202 h`
-
-* Erase old files and read new ones from tape
+### LOAD TAPE - FROM CONSOLE
 ```
-erase * h h
-erase * maclib h
-tape load * h h
-tape rew
-tape load * maclib h
-detach 181
-rename * * h = = h1
-release h
+devinit 480 io/brexxbin.aws
+attach 480 to maint as 181
 ```
-### Help files to MAINT 19D
-* Attach tape via the Hercules console
+### Login to MAINT
 
-`devinit 480 gcclibbin.aws`
-
-* Logon to MAINT
-* Attach tape
-
-`attach 480 to maint as 181`
-
-* Access disk
-
-`access 19D z`
-
-* Read files from tape
+### MAINT 19D DISK
 ```
-tape load * memo z
-tape rew
+access 19D z
 tape load * helpcmd z
 tape rew
 tape load * helpcmd2 z
 tape rew
 release z
 ```
-### Load Programs to MAINT 190
+
+### MAINT 19E DISK
 ```
-access 190 z
-tape load * maclib z
-tape rew
-tape load * txtlib z
-tape rew
-tape load * text z
-tape rew
-tape load sysprof exec z
+access 19E z
+tape load rexxtry exec z
 tape rew
 release z
 ```
 
+### MAINT 190 CMS SYSTEM DISK
+```
+access 190 z
+tape load brexx module z
+tape rew
+tape load brexx text z
+tape rew
+tape load brexxd module z
+tape rew
+tape load brexxd text z
+tape rew
+release z
+```
 ### Done with tape
-
 `detach 181`
 
 ### Regenerate System
@@ -101,8 +75,28 @@ access 193 c
 cmsxgen f00000 cmsseg
 ipl 190
 savesys cms
-{enter}
+{ENTER}
 logoff
+```
+
+### OPTIONAL - LOAD SOURCE
+
+### LOAD TAPE - FROM CONSOLE
+```
+devinit 480 io/brexxsrc.aws
+attach 480 to maint as 181
+```
+### Login to MAINT
+
+### Load source
+```
+link brexx 191 291 mr mult
+access 291 g (erase
+tape load * * g
+detach 291
+detach 181
+
+logoff" -w "^VM/370 Online
 ```
 
 ## Source
